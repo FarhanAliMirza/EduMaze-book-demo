@@ -1,4 +1,5 @@
-import firebase from "firebase";
+import firebase from "firebase/compat/app";
+import "firebase/compat/firestore";
 
 var firebaseApp = firebase.initializeApp({
   apiKey: "AIzaSyBAoJqtx5CIiJ9HNw93yAa73YGajQqadkY",
